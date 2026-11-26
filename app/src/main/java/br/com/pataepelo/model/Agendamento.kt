@@ -1,8 +1,13 @@
-package br.com.pataepelo
+package br.com.pataepelo.model
 
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "agendamentos", indices = [Index(value = ["data", "hora"], unique = true)])
 // Guardamos o nome do pet e o serviço para preservar o histórico do agendamento.
 data class Agendamento(
-    val id: String,
+    @PrimaryKey val id: String,
     val petNome: String,
     val servicoId: Int,
     val servicoNome: String,

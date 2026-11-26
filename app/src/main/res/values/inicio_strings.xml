@@ -1,9 +1,0 @@
-<resources>
-    <string name="inicio_chamada">Banho e tosa para o seu pet</string>
-    <string name="inicio_descricao">Cadastre seu pet, escolha um serviço e agende um horário.</string>
-    <string name="inicio_servicos">Ver serviços</string>
-    <string name="inicio_pet">Meu pet</string>
-    <string name="inicio_agendamentos">Meus agendamentos</string>
-    <string name="voltar">Voltar</string>
-    <string name="preco_formatado">R$ %1$d,00</string>
-</resources>

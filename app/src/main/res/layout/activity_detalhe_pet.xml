@@ -1,0 +1,24 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:padding="24dp">
+
+    <ScrollView android:layout_width="0dp" android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toTopOf="@id/voltar"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView android:id="@+id/foto" android:layout_width="match_parent" android:layout_height="190dp"
+                android:scaleType="centerCrop" android:importantForAccessibility="no" />
+            <TextView android:id="@+id/nome" style="@style/Titulo" android:layout_marginTop="16dp" />
+            <TextView android:id="@+id/especie" style="@style/Texto" />
+            <TextView android:id="@+id/tutor" style="@style/Texto" />
+            <Button android:id="@+id/editar" style="@style/Botao" android:text="@string/pet_editar" />
+            <Button android:id="@+id/excluir" style="@style/BotaoSecundario" android:text="@string/pet_excluir" />
+        </LinearLayout>
+    </ScrollView>
+
+    <Button android:id="@+id/voltar" style="@style/BotaoSecundario" android:layout_width="0dp"
+        android:text="@string/voltar" app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

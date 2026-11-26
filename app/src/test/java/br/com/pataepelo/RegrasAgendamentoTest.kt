@@ -1,5 +1,7 @@
 package br.com.pataepelo
 
+import br.com.pataepelo.model.Agendamento
+import br.com.pataepelo.model.RegrasAgendamento
 import java.time.LocalDateTime
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull

@@ -7,15 +7,17 @@
         android:label="@string/app_name"
         android:supportsRtl="true"
         android:theme="@style/Theme.PataEPelo">
-        <activity android:name=".MainActivity" android:exported="true">
+        <activity android:name=".ui.MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name=".ServicosActivity" android:exported="false" />
-        <activity android:name=".PetActivity" android:exported="false" />
-        <activity android:name=".AgendaActivity" android:exported="false" />
-        <activity android:name=".AgendamentosActivity" android:exported="false" />
+        <activity android:name=".ui.ServicosActivity" android:exported="false" />
+        <activity android:name=".ui.PetsActivity" android:exported="false" />
+<activity android:name=".ui.CadastroActivity" android:exported="false" />
+<activity android:name=".ui.DetalhePetActivity" android:exported="false" />
+        <activity android:name=".ui.AgendaActivity" android:exported="false" />
+        <activity android:name=".ui.AgendamentosActivity" android:exported="false" />
     </application>
 </manifest>

@@ -1,18 +1,10 @@
-package br.com.pataepelo
+package br.com.pataepelo.data
 
+import br.com.pataepelo.model.Pet
 import android.content.Context
 
-class PetStorage(context: Context) {
+internal class PetStorage(context: Context) {
     private val preferencias = context.getSharedPreferences("pataepelo", Context.MODE_PRIVATE)
-
-    fun salvar(pet: Pet): Boolean {
-        // commit() informa se os dados foram gravados no aparelho.
-        return preferencias.edit()
-            .putString("pet_nome", pet.nome)
-            .putString("pet_especie", pet.especie)
-            .putString("pet_tutor", pet.tutor)
-            .commit()
-    }
 
     fun carregar(): Pet? {
         val nome = preferencias.getString("pet_nome", null) ?: return null

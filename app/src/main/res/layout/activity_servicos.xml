@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@color/fundo"
-    android:orientation="vertical">
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/fundo">
 
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent" android:layout_height="0dp"
-    android:layout_weight="1" android:fillViewport="true">
+<ScrollView
+    android:layout_width="0dp" android:layout_height="0dp"
+     android:fillViewport="true"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toTopOf="@id/botaoVoltar">
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
         android:orientation="vertical" android:padding="24dp">
         <TextView style="@style/Titulo" android:layout_marginTop="24dp" android:text="@string/servicos_titulo" />
@@ -20,10 +21,12 @@
     <Button
         android:id="@+id/botaoVoltar"
         style="@style/BotaoSecundario"
-        android:layout_width="match_parent"
+        android:layout_width="0dp"
         android:layout_marginStart="24dp"
         android:layout_marginEnd="24dp"
         android:layout_marginTop="0dp"
         android:layout_marginBottom="16dp"
-        android:text="@string/voltar" />
-</LinearLayout>
+        android:text="@string/voltar"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>
