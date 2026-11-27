@@ -1,0 +1,14 @@
+<resources>
+    <color name="azul">#29AEE6</color>
+    <color name="azul_claro">#1A2C35</color>
+    <color name="amarelo">#FFCC00</color>
+    <color name="texto">#F1F5F8</color>
+    <color name="texto_destaque">#232323</color>
+    <color name="secundario">#B8C4CC</color>
+    <color name="fundo">#121619</color>
+    <color name="cartao">#1D2328</color>
+    <color name="borda">#2F3A42</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="ripple_azul">#3329AEE6</color>
+    <color name="ripple_escuro">#33232323</color>
+</resources>

@@ -3,7 +3,12 @@
     <color name="azul_claro">#E4F5FC</color>
     <color name="amarelo">#FFCC00</color>
     <color name="texto">#232323</color>
+    <color name="texto_destaque">#232323</color>
     <color name="secundario">#464646</color>
     <color name="fundo">#F7FAFC</color>
+    <color name="cartao">#FFFFFF</color>
+    <color name="borda">#D7E8EF</color>
     <color name="branco">#FFFFFF</color>
+    <color name="ripple_azul">#330097D7</color>
+    <color name="ripple_escuro">#33232323</color>
 </resources>

@@ -1,32 +1,44 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent" android:layout_height="match_parent"
-    android:background="@color/fundo">
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo"
+    android:padding="24dp">
 
-<ScrollView
-    android:layout_width="0dp" android:layout_height="0dp"
-     android:fillViewport="true"
-        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
-    app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toTopOf="@id/botaoVoltar">
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="vertical" android:padding="24dp">
-        <TextView style="@style/Titulo" android:layout_marginTop="24dp" android:text="@string/servicos_titulo" />
-        <TextView style="@style/Texto" android:text="@string/servicos_descricao" />
-        <LinearLayout android:id="@+id/listaServicos" android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:orientation="vertical" />
-    </LinearLayout>
-</ScrollView>
+    <TextView
+        android:id="@+id/titulo"
+        style="@style/Titulo"
+        android:layout_width="0dp"
+        android:text="@string/servicos_titulo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/descricao"
+        style="@style/Texto"
+        android:layout_width="0dp"
+        android:text="@string/servicos_descricao"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/titulo" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/listaServicos"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/botaoVoltar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/descricao" />
 
     <Button
         android:id="@+id/botaoVoltar"
         style="@style/BotaoSecundario"
         android:layout_width="0dp"
-        android:layout_marginStart="24dp"
-        android:layout_marginEnd="24dp"
-        android:layout_marginTop="0dp"
-        android:layout_marginBottom="16dp"
         android:text="@string/voltar"
-        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent" />
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>

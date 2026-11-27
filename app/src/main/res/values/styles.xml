@@ -1,13 +1,4 @@
 <resources>
-    <style name="Theme.PataEPelo" parent="android:style/Theme.Material.Light.NoActionBar">
-        <item name="android:fontFamily">sans</item>
-        <item name="android:colorAccent">@color/azul</item>
-        <item name="android:windowLightStatusBar">true</item>
-        <item name="android:statusBarColor">@color/fundo</item>
-        <item name="android:navigationBarColor">@color/azul</item>
-        <item name="android:windowBackground">@color/fundo</item>
-    </style>
-
     <style name="Titulo">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
@@ -46,7 +37,7 @@
     </style>
     <style name="BotaoDestaque" parent="Botao">
         <item name="android:background">@drawable/bg_botao_destaque</item>
-        <item name="android:textColor">@color/texto</item>
+        <item name="android:textColor">@color/texto_destaque</item>
         <item name="android:textStyle">bold</item>
     </style>
     <style name="BotaoSecundario" parent="Botao">

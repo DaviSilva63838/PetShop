@@ -26,7 +26,7 @@ O cadastro do pet e os agendamentos usam `SharedPreferences`. As telas foram fei
 
 ## Integrantes
 
-Preencher os nomes da dupla.
+Davi Oliveira e Vinicius Estácio 
 
 ## Imagens
 
