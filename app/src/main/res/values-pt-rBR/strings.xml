@@ -57,9 +57,7 @@
     <string name="servicos_descricao">Escolha o serviço que deseja agendar.</string>
     <string name="servico_agendar">Agendar %1$s</string>
     <string name="app_name">Pata &amp; Pelo</string>
-    <string name="inicio_site">Visitar o site da Petiko</string>
     <string name="erro_banco">Não foi possível acessar os dados salvos.</string>
-    <string name="erro_navegador">Nenhum navegador disponível.</string>
     <string name="pet_foto">Escolher foto</string>
     <string name="pets_vazio">Nenhum pet cadastrado ainda.</string>
     <string name="pet_editar">Editar pet</string>

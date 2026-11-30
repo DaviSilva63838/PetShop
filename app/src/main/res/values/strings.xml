@@ -57,9 +57,7 @@
     <string name="servicos_descricao">Choose the service you want to book.</string>
     <string name="servico_agendar">Book %1$s</string>
     <string name="app_name">Pata &amp; Pelo</string>
-    <string name="inicio_site">Visit the Petiko website</string>
     <string name="erro_banco">Could not access the saved data.</string>
-    <string name="erro_navegador">No web browser available.</string>
     <string name="pet_foto">Choose a photo</string>
     <string name="pets_vazio">No pets added yet.</string>
     <string name="pet_editar">Edit pet</string>

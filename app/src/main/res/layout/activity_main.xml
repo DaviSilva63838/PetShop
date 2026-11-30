@@ -62,7 +62,6 @@
             <Button android:id="@+id/botaoServicos" style="@style/BotaoDestaque" android:text="@string/inicio_servicos" />
             <Button android:id="@+id/botaoPet" style="@style/BotaoSecundario" android:text="@string/inicio_pet" />
             <Button android:id="@+id/botaoAgendamentos" style="@style/BotaoSecundario" android:text="@string/inicio_agendamentos" />
-            <Button android:id="@+id/botaoSite" style="@style/BotaoSecundario" android:text="@string/inicio_site" />
         </LinearLayout>
 
     </LinearLayout>
